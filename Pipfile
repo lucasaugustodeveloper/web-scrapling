@@ -1,0 +1,22 @@
+[[source]]
+name = "pypi"
+url = "https://pypi.org/simple"
+verify_ssl = true
+
+[packages]
+requests = "*"
+beautifulsoup4 = "*"
+lxml = "*"
+ebooklib = "*"
+markdown = "*"
+
+[dev-packages]
+pytest = "*"
+pytest-mock = "*"
+pytest-cov = "*"
+ruff = "*"
+isort = "*"
+black = "*"
+
+[requires]
+python_version = "3.11"

@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  web-scrapling:
+    build: .
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: make -n
+    # You can expose ports if needed, e.g., for a Flask app
+    # ports:
+    #   - "8000:8000"

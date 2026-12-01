@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+lxml
+ebooklib
+markdown
+pytest
+pytest-mock
+pytest-cov
+ruff
+isort
+black
